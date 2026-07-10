@@ -1,4 +1,5 @@
 # skins
-[sheol shell](https://shefinallyspread.s-ul.eu/8MXaN1bE)
-![selection-mode](https://github.com/user-attachments/assets/8addcf52-c480-493b-8dfe-17f147730b17)
-![gameplay](https://github.com/user-attachments/assets/0d2fd974-df52-4670-8d08-c0a5f6e0e53b)
+[ruri no tori](https://shefinallyspread.s-ul.eu/c8Sf281F)
+![selection-mode](https://github.com/user-attachments/assets/10db13ab-ae3f-4ff4-bc45-5f907722514d)
+![gameplay](https://github.com/user-attachments/assets/8a609196-5b55-4261-8a93-c531fd77bbf5)
+
