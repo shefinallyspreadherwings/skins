@@ -3,10 +3,10 @@
 all my skins inspired by [stellasu](https://osu.ppy.sh/users/8508931) 
 (im too lazy to take decent screenshots)
 
-[celes](https://shefinallyspread.s-ul.eu/ghEtIR9z)
-![selection-mode](https://github.com/user-attachments/assets/d2a5bbda-8972-49f1-9e60-55196a27b275)
+[celes](https://shefinallyspread.s-ul.eu/Db7dNitZ)
+![selection-mode](https://github.com/user-attachments/assets/f91ba358-c790-40bd-9ff8-fbcd02042661)
 ![gameplay](https://github.com/user-attachments/assets/f40ec608-2cf6-4761-8ae2-9633abd76f22)
-![results-screen](https://github.com/user-attachments/assets/1813798f-ecc7-405c-bc34-9e098fc6877b)
+![results-screen](https://github.com/user-attachments/assets/80feed49-d6f1-4dbc-bb5f-3c88497126e6)
 
 
 
